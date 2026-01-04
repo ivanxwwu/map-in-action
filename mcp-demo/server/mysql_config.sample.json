@@ -1,0 +1,74 @@
+{
+  "test": {
+    "default": {
+      "host": "xx",
+      "port": 3306,
+      "user": "live_user",
+      "password": "pwd",
+      "charset": "utf8mb4"
+    },
+    "order_db": {
+      "host": "xx",
+      "port": 3306,
+      "user": "live_user",
+      "password": "pwd",
+      "charset": "utf8mb4"
+    }
+  },
+  "uat": {
+    "default": {
+      "host": "xx",
+      "port": 3306,
+      "user": "live_user",
+      "password": "pwd",
+      "charset": "utf8mb4"
+    },
+    "order_db": {
+      "host": "xx",
+      "port": 3306,
+      "user": "live_user",
+      "password": "pwd",
+      "charset": "utf8mb4"
+    }
+  },
+  "staging": {
+    "default": {
+      "host": "xx",
+      "port": 3306,
+      "user": "live_user",
+      "password": "pwd",
+      "charset": "utf8mb4"
+    },
+    "order_db": {
+      "host": "xx",
+      "port": 3306,
+      "user": "live_user",
+      "password": "pwd",
+      "charset": "utf8mb4"
+    }
+  },
+  "live": {
+    "default": {
+      "host": "xx",
+      "port": 3306,
+      "user": "live_user",
+      "password": "pwd",
+      "charset": "utf8mb4"
+    },
+    "user_db": {
+      "host": "xx",
+      "port": 3306,
+      "user": "live_user",
+      "password": "pwd",
+      "charset": "utf8mb4"
+    },
+    "order_db": {
+      "host": "live-mysql.example.com",
+      "port": 3306,
+      "user": "live_user",
+      "password": "live_password",
+      "charset": "utf8mb4"
+    }
+  }
+}
+
