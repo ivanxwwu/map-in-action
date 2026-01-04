@@ -17,8 +17,7 @@ import asyncio
 import logging
 
 from langchain_mcp_adapters.tools import load_mcp_tools
-from langgraph.prebuilt import create_react_agent
-from langgraph.prebuilt import chat_agent_executor
+from langchain.agents import create_agent
 from langchain_core.messages import SystemMessage, HumanMessage
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 
@@ -40,7 +39,7 @@ if not os.getenv("QWEATHER_API_BASE"):
 
 # 配置 ChatOpenAI
 model = ChatOpenAI(
-    api_key="XXX",
+    api_key=os.getenv("DEEPSEEK_API_KEY", ""),
     base_url="https://api.deepseek.com",
     model="deepseek-chat",
     temperature=0
@@ -108,10 +107,12 @@ async def main():
 
                 # Create and run the agent
                 logger.info("正在创建agent...")
-                agent = create_react_agent(
+                # 将 SystemMessage 转换为字符串作为 system_prompt
+                system_prompt_text = prompt.content if isinstance(prompt, SystemMessage) else str(prompt)
+                agent = create_agent(
                     model=model,  
                     tools=tools,
-                    prompt=prompt
+                    system_prompt=system_prompt_text
                 )
                 logger.info("Agent创建成功")
 

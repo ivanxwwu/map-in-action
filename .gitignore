@@ -178,3 +178,14 @@ mcp-demo/venv_mcp-demo/
 mcp-rag/milvus-mcp-server/volumes/
 mcp-demo/.env
 venv_mcp-demo/*
+# MySQL 配置文件（包含敏感信息）
+mcp-demo/server/mysql_config.json
+# Elasticsearch 配置文件（包含敏感信息）
+mcp-demo/server/es_config.json
+mcp-demo/server/*.txt
+mcp-demo/server/*.sh
+mcp-demo/server/log_config.json
+mcp-demo/server/mysql_config.json
+mcp-demo/server/es_config.json
+mcp-demo/server/*.md
+mcp-demo/*.sh

@@ -1,0 +1,60 @@
+{
+  "environments": {
+    "test": {
+      "default": {
+        "portal": "sample.io",
+        "token": "sample_token"
+      },
+      "payment_apps": {
+        "portal": "https://sample.io",
+        "token": "sample_token",
+        "applications": [
+          "sample_app1",
+          "sample_app2"
+        ]
+      }
+    },
+    "uat": {
+      "default": {
+        "portal": "sample.io",
+        "token": "sample_token"
+      },
+      "payment_apps": {
+        "portal": "https://sample.io",
+        "token": "sample_token",
+        "applications": [
+          "sample_app1",
+          "sample_app2"
+        ]
+      }
+    },
+    "staging": {
+      "default": {
+        "portal": "sample.io",
+        "token": "sample_token"
+      },
+      "payment_apps": {
+        "portal": "https://sample.io",
+        "token": "sample_token",
+        "applications": [
+          "sample_app1",
+          "sample_app2"
+        ]
+      }
+    },
+    "live": {
+      "default": {
+        "portal": "sample.io",
+        "token": "sample_token"
+      },
+      "payment_apps": {
+        "portal": "https://sample.io",
+        "token": "sample_token",
+        "applications": [
+          "sample_app1",
+          "sample_app2"
+        ]
+      }
+    }
+  }
+}

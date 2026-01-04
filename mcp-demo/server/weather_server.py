@@ -36,8 +36,8 @@ load_dotenv(dotenv_path)
 mcp = FastMCP("weather")
 
 # 从环境变量中读取常量
-QWEATHER_API_BASE = os.getenv("QWEATHER_API_BASE")
-QWEATHER_API_KEY = os.getenv("QWEATHER_API_KEY")
+QWEATHER_API_BASE = 'https://nm4y3k9nur.re.qweatherapi.com/v7'
+QWEATHER_API_KEY = 'beb4662b7c9e4d80b67b8c20df9e742a'
 
 async def make_qweather_request(endpoint: str, params: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     """

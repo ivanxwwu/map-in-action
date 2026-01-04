@@ -21,7 +21,7 @@ from langchain_core.messages import SystemMessage
 from langchain_core.tools import BaseTool
 from langchain_mcp_adapters.tools import load_mcp_tools
 from langchain_openai import ChatOpenAI
-from langgraph.prebuilt import create_react_agent
+from langchain.agents import create_agent
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
 
@@ -219,16 +219,18 @@ class MCPClient:
         tools = await self.server.list_tools()
 
         ## 更简洁的代理创建流程：
-        # LangChain版本使用create_react_agent函数
-        # 直接创建代理，并指定模型、工具和提示
+        # LangChain版本使用create_agent函数（从langchain.agents导入）
+        # 直接创建代理，并指定模型、工具和系统提示
         # 简化了代码复杂度
         
         # LangChain方式创建和运行agent
         logger.info("正在创建agent...")
-        agent = create_react_agent(
+        # 将 SystemMessage 转换为字符串作为 system_prompt
+        system_prompt_text = prompt.content if isinstance(prompt, SystemMessage) else str(prompt)
+        agent = create_agent(
             model=self.llm_client,  
             tools=tools,
-            prompt=prompt
+            system_prompt=system_prompt_text
         )
         logger.info("Agent创建成功")
 

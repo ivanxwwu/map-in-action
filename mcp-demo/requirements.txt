@@ -9,5 +9,8 @@ asyncio==3.4.3
 openai==1.77.0
 # LangChain MCP 适配器
 langchain-mcp-adapters==0.0.9
-langgraph==0.4.1
+langchain>=1.2.0
 langchain-openai==0.3.16
+langchain-ollama>=0.1.0
+# MySQL 连接库
+pymysql==1.1.0

@@ -70,7 +70,7 @@ class Configuration:
     @property
     def base_url(self) -> str:
         """获取 DeepSeek API 基础 URL"""
-        return os.getenv("DEEPSEEK_BASE_URL", "https://api.deepseek.com")
+        return os.getenv("DEEPSEEK_BASE_URL", "https://api.deepseek.com/v1")
     
     @property
     def model(self) -> str:
